@@ -1,0 +1,2862 @@
+fileFormatVersion: 2
+guid: b403e77f9b120de9bb1c75d8ff2da8c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3345321808389231990
+    second: Laps_EmptyBox_0
+  - first:
+      213: 4335157284063299445
+    second: Laps_EmptyBox_1
+  - first:
+      213: 8095132447264596348
+    second: Laps_EmptyBox_2
+  - first:
+      213: 1854549722131143174
+    second: Laps_EmptyBox_3
+  - first:
+      213: -8299813808969873276
+    second: Laps_EmptyBox_4
+  - first:
+      213: 1232799177555132716
+    second: Laps_EmptyBox_5
+  - first:
+      213: 4005717691014810066
+    second: Laps_EmptyBox_6
+  - first:
+      213: 7382390471480612258
+    second: Laps_EmptyBox_7
+  - first:
+      213: -4941547719898777549
+    second: Laps_EmptyBox_8
+  - first:
+      213: 4173342503815723380
+    second: Laps_EmptyBox_9
+  - first:
+      213: -5623273971698275410
+    second: Laps_EmptyBox_10
+  - first:
+      213: -8477941049615827967
+    second: Laps_EmptyBox_11
+  - first:
+      213: 1209477845714701428
+    second: Laps_EmptyBox_12
+  - first:
+      213: -6918686120485910155
+    second: Laps_EmptyBox_13
+  - first:
+      213: -5552955463138643456
+    second: Laps_EmptyBox_14
+  - first:
+      213: 5135254615211209016
+    second: Laps_EmptyBox_15
+  - first:
+      213: 2829303793574473807
+    second: Laps_EmptyBox_16
+  - first:
+      213: 2949812214862441348
+    second: Laps_EmptyBox_17
+  - first:
+      213: -6225623144521084120
+    second: Laps_EmptyBox_18
+  - first:
+      213: 8297289664299196351
+    second: Laps_EmptyBox_19
+  - first:
+      213: -2140771065973591469
+    second: Laps_EmptyBox_20
+  - first:
+      213: 8573704103470091103
+    second: Laps_EmptyBox_21
+  - first:
+      213: -8933627632558373311
+    second: Laps_EmptyBox_22
+  - first:
+      213: 3043985711622077622
+    second: Laps_EmptyBox_23
+  - first:
+      213: -2909628092703246986
+    second: Laps_EmptyBox_24
+  - first:
+      213: 4971063636143228707
+    second: Laps_EmptyBox_25
+  - first:
+      213: -7072015374933919888
+    second: Laps_EmptyBox_26
+  - first:
+      213: 1687009834062917160
+    second: Laps_EmptyBox_27
+  - first:
+      213: 4068165209441115638
+    second: Laps_EmptyBox_28
+  - first:
+      213: -6311000433405065142
+    second: Laps_EmptyBox_29
+  - first:
+      213: 8857191760439241148
+    second: Laps_EmptyBox_30
+  - first:
+      213: -6543479259811628877
+    second: Laps_EmptyBox_31
+  - first:
+      213: -4510400807901364198
+    second: Laps_EmptyBox_32
+  - first:
+      213: -3696790660630131260
+    second: Laps_EmptyBox_33
+  - first:
+      213: 3498710543949070025
+    second: Laps_EmptyBox_34
+  - first:
+      213: -3002053490639403321
+    second: Laps_EmptyBox_35
+  - first:
+      213: -3016705577995697828
+    second: Laps_EmptyBox_36
+  - first:
+      213: -78099659971856303
+    second: Laps_EmptyBox_37
+  - first:
+      213: -4892788778312130091
+    second: Laps_EmptyBox_38
+  - first:
+      213: -2437507014125524045
+    second: Laps_EmptyBox_39
+  - first:
+      213: -2159403295107335028
+    second: Laps_EmptyBox_40
+  - first:
+      213: 8771860146505756754
+    second: Laps_EmptyBox_41
+  - first:
+      213: 4756278761325440472
+    second: Laps_EmptyBox_42
+  - first:
+      213: -2494156054464216461
+    second: Laps_EmptyBox_43
+  - first:
+      213: -5711439099444223570
+    second: Laps_EmptyBox_44
+  - first:
+      213: -5174546547065005128
+    second: Laps_EmptyBox_45
+  - first:
+      213: 6755914470867077168
+    second: Laps_EmptyBox_46
+  - first:
+      213: -1772139396129797570
+    second: Laps_EmptyBox_47
+  - first:
+      213: -5949481821115231220
+    second: Laps_EmptyBox_48
+  - first:
+      213: -333216542103676029
+    second: Laps_EmptyBox_49
+  - first:
+      213: -5809658010520681157
+    second: Laps_EmptyBox_50
+  - first:
+      213: 274602000178091344
+    second: Laps_EmptyBox_51
+  - first:
+      213: 5527656944058518252
+    second: Laps_EmptyBox_52
+  - first:
+      213: -155480233548529941
+    second: Laps_EmptyBox_53
+  - first:
+      213: 450188349374451437
+    second: Laps_EmptyBox_54
+  - first:
+      213: -2535854016853108363
+    second: Laps_EmptyBox_55
+  - first:
+      213: -3701364062662551647
+    second: Laps_EmptyBox_56
+  - first:
+      213: -4908353310359730685
+    second: Laps_EmptyBox_57
+  - first:
+      213: 2152752978475358523
+    second: Laps_EmptyBox_58
+  - first:
+      213: 1050451611398060448
+    second: Laps_EmptyBox_59
+  - first:
+      213: -4002753311469259886
+    second: Laps_EmptyBox_60
+  - first:
+      213: 8300706930466438267
+    second: Laps_EmptyBox_61
+  - first:
+      213: 169014244196135958
+    second: Laps_EmptyBox_62
+  - first:
+      213: -2166091173406728602
+    second: Laps_EmptyBox_63
+  - first:
+      213: -1919742775901828638
+    second: Laps_EmptyBox_64
+  - first:
+      213: -8980536084769157160
+    second: Laps_EmptyBox_65
+  - first:
+      213: 2126995114978551695
+    second: Laps_EmptyBox_66
+  - first:
+      213: 625255715218957836
+    second: Laps_EmptyBox_67
+  - first:
+      213: -3706042198141018783
+    second: Laps_EmptyBox_68
+  - first:
+      213: 4433086789203042071
+    second: Laps_EmptyBox_69
+  - first:
+      213: -1818643681848178530
+    second: Laps_EmptyBox_70
+  - first:
+      213: 2571183003484713884
+    second: Laps_EmptyBox_71
+  - first:
+      213: -8275189979259071020
+    second: Laps_EmptyBox_72
+  - first:
+      213: -3247164880329464037
+    second: Laps_EmptyBox_73
+  - first:
+      213: 4184140449915077254
+    second: Laps_EmptyBox_74
+  - first:
+      213: 6412393241170950825
+    second: Laps_EmptyBox_75
+  - first:
+      213: -6088996356716470405
+    second: Laps_EmptyBox_76
+  - first:
+      213: -3964550338630950720
+    second: Laps_EmptyBox_77
+  - first:
+      213: -8437743563167270349
+    second: Laps_EmptyBox_78
+  - first:
+      213: -3328135055543060958
+    second: Laps_EmptyBox_79
+  - first:
+      213: -1878210781432842424
+    second: Laps_EmptyBox_80
+  - first:
+      213: 7793148670163940760
+    second: Laps_EmptyBox_81
+  - first:
+      213: -3559402202288105146
+    second: Laps_EmptyBox_82
+  - first:
+      213: -5844205696122103452
+    second: Laps_EmptyBox_83
+  - first:
+      213: 8311729290367429705
+    second: Laps_EmptyBox_84
+  - first:
+      213: -9080800333949865188
+    second: Laps_EmptyBox_85
+  - first:
+      213: 4335663828573567054
+    second: Laps_EmptyBox_86
+  - first:
+      213: 6757747303455973902
+    second: Laps_EmptyBox_87
+  - first:
+      213: -6964635313338730459
+    second: Laps_EmptyBox_88
+  - first:
+      213: 4064802322043141956
+    second: Laps_EmptyBox_89
+  - first:
+      213: 7894585954652952503
+    second: Laps_EmptyBox_90
+  - first:
+      213: 1702555496703522010
+    second: Laps_EmptyBox_91
+  - first:
+      213: 4220452663831152383
+    second: Laps_EmptyBox_92
+  - first:
+      213: 4032968944349209104
+    second: Laps_EmptyBox_93
+  - first:
+      213: -3694867207930468303
+    second: Laps_EmptyBox_94
+  - first:
+      213: 7539816147115582943
+    second: Laps_EmptyBox_95
+  - first:
+      213: 6800518759912953673
+    second: Laps_EmptyBox_96
+  - first:
+      213: -7808145869995545246
+    second: Laps_EmptyBox_97
+  - first:
+      213: 1874765008298468328
+    second: Laps_EmptyBox_98
+  - first:
+      213: 4591694743470033957
+    second: Laps_EmptyBox_99
+  - first:
+      213: 1682107060174061326
+    second: Laps_EmptyBox_100
+  - first:
+      213: -3148972958951381738
+    second: Laps_EmptyBox_101
+  - first:
+      213: 3419212042657006133
+    second: Laps_EmptyBox_102
+  - first:
+      213: -2462695734069236550
+    second: Laps_EmptyBox_103
+  - first:
+      213: 3788409294845842985
+    second: Laps_EmptyBox_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Laps_EmptyBox_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 178
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8aa79f1a870391d0800000000000000
+      internalID: -3345321808389231990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 188
+        width: 37
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5774a0ac492992c30800000000000000
+      internalID: 4335157284063299445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71e1f82210b75070800000000000000
+      internalID: 8095132447264596348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_3
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a1ded752facb910800000000000000
+      internalID: 1854549722131143174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_4
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4880876a05321dc80800000000000000
+      internalID: -8299813808969873276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_5
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2141910258cb1110800000000000000
+      internalID: 1232799177555132716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_6
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d98f6b440b279730800000000000000
+      internalID: 4005717691014810066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_7
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a594dd2505837660800000000000000
+      internalID: 7382390471480612258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_8
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338bacab7881c6bb0800000000000000
+      internalID: -4941547719898777549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_9
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479b9f955e0bae930800000000000000
+      internalID: 4173342503815723380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_10
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab693abd1e16f1b0800000000000000
+      internalID: -5623273971698275410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_11
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c32fe888d485a80800000000000000
+      internalID: -8477941049615827967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c878d41bde8c010800000000000000
+      internalID: 1209477845714701428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_13
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579030451a3ebff90800000000000000
+      internalID: -6918686120485910155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_14
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0027e065d60ffe2b0800000000000000
+      internalID: -5552955463138643456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_15
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83179d26dd6144740800000000000000
+      internalID: 5135254615211209016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_16
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40fba95fc4b34720800000000000000
+      internalID: 2829303793574473807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_17
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bebf4a496dfe820800000000000000
+      internalID: 2949812214862441348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_18
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823de5d1cb42a99a0800000000000000
+      internalID: -6225623144521084120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_19
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfd21f1df4e52370800000000000000
+      internalID: 8297289664299196351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_20
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352b53bce047a42e0800000000000000
+      internalID: -2140771065973591469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_21
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bc4a8e47aebf670800000000000000
+      internalID: 8573704103470091103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_22
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1468eb52001650480800000000000000
+      internalID: -8933627632558373311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_23
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc399280e86e3a20800000000000000
+      internalID: 3043985711622077622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_24
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675fce16aacee97d0800000000000000
+      internalID: -2909628092703246986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_25
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327cd2c0a04ccf440800000000000000
+      internalID: 4971063636143228707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_26
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07776f25c772bdd90800000000000000
+      internalID: -7072015374933919888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_27
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e29e38186796710800000000000000
+      internalID: 1687009834062917160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_28
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd175434b6057830800000000000000
+      internalID: 4068165209441115638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_29
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a480e8dfa82da68a0800000000000000
+      internalID: -6311000433405065142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_30
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb96f7c8af01bea70800000000000000
+      internalID: 8857191760439241148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_31
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8bac33844e035a0800000000000000
+      internalID: -6543479259811628877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_32
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a108762cc56d761c0800000000000000
+      internalID: -4510400807901364198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_33
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdc8280b7c52bcc0800000000000000
+      internalID: -3696790660630131260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_34
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce7ff7e3baed8030800000000000000
+      internalID: 3498710543949070025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_35
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c687bd71409656d0800000000000000
+      internalID: -3002053490639403321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_36
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5180af82428226d0800000000000000
+      internalID: -3016705577995697828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_37
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1587c46e5c88aeef0800000000000000
+      internalID: -78099659971856303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_38
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d120bb7782591cb0800000000000000
+      internalID: -4892788778312130091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_39
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb668df84c3c2ed0800000000000000
+      internalID: -2437507014125524045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_40
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cb154e4224802e0800000000000000
+      internalID: -2159403295107335028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_41
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 190
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250b1e3f358ebb970800000000000000
+      internalID: 8771860146505756754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_42
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 189
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dda9856552b10240800000000000000
+      internalID: 4756278761325440472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_43
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 179
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3724547784af26dd0800000000000000
+      internalID: -2494156054464216461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_44
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 161
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1a9594664ecb0b0800000000000000
+      internalID: -5711439099444223570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_45
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 163
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb5774d4515038b0800000000000000
+      internalID: -5174546547065005128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_46
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 143
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03804f8ba64d1cd50800000000000000
+      internalID: 6755914470867077168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 141
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a4531cb981867e0800000000000000
+      internalID: -1772139396129797570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0458ce2ec13f6da0800000000000000
+      internalID: -5949481821115231220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_49
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 122
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b50a6025d206bf0800000000000000
+      internalID: -333216542103676029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35896002d2ff5fa0800000000000000
+      internalID: -5809658010520681157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_51
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 101
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0551a3370159fc300800000000000000
+      internalID: 274602000178091344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_52
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 80
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea44de24be26bc40800000000000000
+      internalID: 5527656944058518252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 78
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beebeb52d8f97ddf0800000000000000
+      internalID: -155480233548529941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deecb762be36f3600800000000000000
+      internalID: 450188349374451437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_55
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 59
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579193b0536deccd0800000000000000
+      internalID: -2535854016853108363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 38
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a71a94eefc12acc0800000000000000
+      internalID: -3701364062662551647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_57
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 21
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30645e77ba602ebb0800000000000000
+      internalID: -4908353310359730685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_58
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 40
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39103b9d6d10ed10800000000000000
+      internalID: 2152752978475358523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_59
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 19
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a93e1fcc24f39e00800000000000000
+      internalID: 1050451611398060448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_60
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2933b5a121d5378c0800000000000000
+      internalID: -4002753311469259886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_61
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 4
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c331769f8023370800000000000000
+      internalID: 8300706930466438267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_62
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614ba434f85785200800000000000000
+      internalID: 169014244196135958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_63
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e9bf1ed8f70f1e0800000000000000
+      internalID: -2166091173406728602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_64
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9cf36dd14bb55e0800000000000000
+      internalID: -1919742775901828638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_65
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfc1c6030abe5380800000000000000
+      internalID: -8980536084769157160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_66
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87a94ba9ca948d10800000000000000
+      internalID: 2126995114978551695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_67
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06a86f92ca5da800800000000000000
+      internalID: 625255715218957836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_68
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d5239914e719cc0800000000000000
+      internalID: -3706042198141018783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_69
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f9ce082fc758d30800000000000000
+      internalID: 4433086789203042071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_70
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e984e6af431e2c6e0800000000000000
+      internalID: -1818643681848178530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_71
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c937a37a15daea320800000000000000
+      internalID: 2571183003484713884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_72
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d51465ce8e982d80800000000000000
+      internalID: -8275189979259071020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_73
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17a6dcdeb0cfe2d0800000000000000
+      internalID: -3247164880329464037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_74
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6820887129d011a30800000000000000
+      internalID: 4184140449915077254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_75
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa3c14bda56df850800000000000000
+      internalID: 6412393241170950825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_76
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f544f031a8f7ba0800000000000000
+      internalID: -6088996356716470405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_77
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c06fbbd8761bf8c0800000000000000
+      internalID: -3964550338630950720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_78
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a73933fec17ea80800000000000000
+      internalID: -8437743563167270349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_79
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226b4d9dcc610d1d0800000000000000
+      internalID: -3328135055543060958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_80
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847f267de314fe5e0800000000000000
+      internalID: -1878210781432842424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_81
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895fde6fc63d62c60800000000000000
+      internalID: 7793148670163940760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_82
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649dfd73e867a9ec0800000000000000
+      internalID: -3559402202288105146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_83
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469d35022e535eea0800000000000000
+      internalID: -5844205696122103452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_84
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c6f8d80c1395370800000000000000
+      internalID: 8311729290367429705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_85
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c137baa55348af180800000000000000
+      internalID: -9080800333949865188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_86
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4833afd74f5b2c30800000000000000
+      internalID: 4335663828573567054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_87
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02e8505e5758cd50800000000000000
+      internalID: 6757747303455973902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_88
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528bd4e2515a85f90800000000000000
+      internalID: -6964635313338730459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_89
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f7097fc24196830800000000000000
+      internalID: 4064802322043141956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_90
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b790e339143f8d60800000000000000
+      internalID: 7894585954652952503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_91
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4f6672431b0a710800000000000000
+      internalID: 1702555496703522010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_92
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6c10b365f029a30800000000000000
+      internalID: 4220452663831152383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_93
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012ed1623ebf7f730800000000000000
+      internalID: 4032968944349209104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_94
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138a013c9d139bcc0800000000000000
+      internalID: -3694867207930468303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_95
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5249096dec2a860800000000000000
+      internalID: 7539816147115582943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_96
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947ddfc08cb406e50800000000000000
+      internalID: 6800518759912953673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_97
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d6b7853b4e3a390800000000000000
+      internalID: -7808145869995545246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_98
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e366f497d0840a10800000000000000
+      internalID: 1874765008298468328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_99
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c4f859a0af8bf30800000000000000
+      internalID: 4591694743470033957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_100
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ff9d3857b085710800000000000000
+      internalID: 1682107060174061326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_101
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615646e17c99c44d0800000000000000
+      internalID: -3148972958951381738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_102
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5320f4eac3b737f20800000000000000
+      internalID: 3419212042657006133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_103
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 0
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abceeec174fb2ddd0800000000000000
+      internalID: -2462695734069236550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laps_EmptyBox_104
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 0
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926131b8e22239430800000000000000
+      internalID: 3788409294845842985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Laps_EmptyBox_0: -3345321808389231990
+      Laps_EmptyBox_1: 4335157284063299445
+      Laps_EmptyBox_10: -5623273971698275410
+      Laps_EmptyBox_100: 1682107060174061326
+      Laps_EmptyBox_101: -3148972958951381738
+      Laps_EmptyBox_102: 3419212042657006133
+      Laps_EmptyBox_103: -2462695734069236550
+      Laps_EmptyBox_104: 3788409294845842985
+      Laps_EmptyBox_11: -8477941049615827967
+      Laps_EmptyBox_12: 1209477845714701428
+      Laps_EmptyBox_13: -6918686120485910155
+      Laps_EmptyBox_14: -5552955463138643456
+      Laps_EmptyBox_15: 5135254615211209016
+      Laps_EmptyBox_16: 2829303793574473807
+      Laps_EmptyBox_17: 2949812214862441348
+      Laps_EmptyBox_18: -6225623144521084120
+      Laps_EmptyBox_19: 8297289664299196351
+      Laps_EmptyBox_2: 8095132447264596348
+      Laps_EmptyBox_20: -2140771065973591469
+      Laps_EmptyBox_21: 8573704103470091103
+      Laps_EmptyBox_22: -8933627632558373311
+      Laps_EmptyBox_23: 3043985711622077622
+      Laps_EmptyBox_24: -2909628092703246986
+      Laps_EmptyBox_25: 4971063636143228707
+      Laps_EmptyBox_26: -7072015374933919888
+      Laps_EmptyBox_27: 1687009834062917160
+      Laps_EmptyBox_28: 4068165209441115638
+      Laps_EmptyBox_29: -6311000433405065142
+      Laps_EmptyBox_3: 1854549722131143174
+      Laps_EmptyBox_30: 8857191760439241148
+      Laps_EmptyBox_31: -6543479259811628877
+      Laps_EmptyBox_32: -4510400807901364198
+      Laps_EmptyBox_33: -3696790660630131260
+      Laps_EmptyBox_34: 3498710543949070025
+      Laps_EmptyBox_35: -3002053490639403321
+      Laps_EmptyBox_36: -3016705577995697828
+      Laps_EmptyBox_37: -78099659971856303
+      Laps_EmptyBox_38: -4892788778312130091
+      Laps_EmptyBox_39: -2437507014125524045
+      Laps_EmptyBox_4: -8299813808969873276
+      Laps_EmptyBox_40: -2159403295107335028
+      Laps_EmptyBox_41: 8771860146505756754
+      Laps_EmptyBox_42: 4756278761325440472
+      Laps_EmptyBox_43: -2494156054464216461
+      Laps_EmptyBox_44: -5711439099444223570
+      Laps_EmptyBox_45: -5174546547065005128
+      Laps_EmptyBox_46: 6755914470867077168
+      Laps_EmptyBox_47: -1772139396129797570
+      Laps_EmptyBox_48: -5949481821115231220
+      Laps_EmptyBox_49: -333216542103676029
+      Laps_EmptyBox_5: 1232799177555132716
+      Laps_EmptyBox_50: -5809658010520681157
+      Laps_EmptyBox_51: 274602000178091344
+      Laps_EmptyBox_52: 5527656944058518252
+      Laps_EmptyBox_53: -155480233548529941
+      Laps_EmptyBox_54: 450188349374451437
+      Laps_EmptyBox_55: -2535854016853108363
+      Laps_EmptyBox_56: -3701364062662551647
+      Laps_EmptyBox_57: -4908353310359730685
+      Laps_EmptyBox_58: 2152752978475358523
+      Laps_EmptyBox_59: 1050451611398060448
+      Laps_EmptyBox_6: 4005717691014810066
+      Laps_EmptyBox_60: -4002753311469259886
+      Laps_EmptyBox_61: 8300706930466438267
+      Laps_EmptyBox_62: 169014244196135958
+      Laps_EmptyBox_63: -2166091173406728602
+      Laps_EmptyBox_64: -1919742775901828638
+      Laps_EmptyBox_65: -8980536084769157160
+      Laps_EmptyBox_66: 2126995114978551695
+      Laps_EmptyBox_67: 625255715218957836
+      Laps_EmptyBox_68: -3706042198141018783
+      Laps_EmptyBox_69: 4433086789203042071
+      Laps_EmptyBox_7: 7382390471480612258
+      Laps_EmptyBox_70: -1818643681848178530
+      Laps_EmptyBox_71: 2571183003484713884
+      Laps_EmptyBox_72: -8275189979259071020
+      Laps_EmptyBox_73: -3247164880329464037
+      Laps_EmptyBox_74: 4184140449915077254
+      Laps_EmptyBox_75: 6412393241170950825
+      Laps_EmptyBox_76: -6088996356716470405
+      Laps_EmptyBox_77: -3964550338630950720
+      Laps_EmptyBox_78: -8437743563167270349
+      Laps_EmptyBox_79: -3328135055543060958
+      Laps_EmptyBox_8: -4941547719898777549
+      Laps_EmptyBox_80: -1878210781432842424
+      Laps_EmptyBox_81: 7793148670163940760
+      Laps_EmptyBox_82: -3559402202288105146
+      Laps_EmptyBox_83: -5844205696122103452
+      Laps_EmptyBox_84: 8311729290367429705
+      Laps_EmptyBox_85: -9080800333949865188
+      Laps_EmptyBox_86: 4335663828573567054
+      Laps_EmptyBox_87: 6757747303455973902
+      Laps_EmptyBox_88: -6964635313338730459
+      Laps_EmptyBox_89: 4064802322043141956
+      Laps_EmptyBox_9: 4173342503815723380
+      Laps_EmptyBox_90: 7894585954652952503
+      Laps_EmptyBox_91: 1702555496703522010
+      Laps_EmptyBox_92: 4220452663831152383
+      Laps_EmptyBox_93: 4032968944349209104
+      Laps_EmptyBox_94: -3694867207930468303
+      Laps_EmptyBox_95: 7539816147115582943
+      Laps_EmptyBox_96: 6800518759912953673
+      Laps_EmptyBox_97: -7808145869995545246
+      Laps_EmptyBox_98: 1874765008298468328
+      Laps_EmptyBox_99: 4591694743470033957
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
